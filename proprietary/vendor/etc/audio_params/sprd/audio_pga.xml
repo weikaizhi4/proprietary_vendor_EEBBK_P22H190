@@ -2368,17 +2368,17 @@
         <Handsfree>
             <Playback>
                 <VBC_DAC0_DG ctl="VBC DAC0 DG Set">
-                    <volume0 visible="true" val="0x18" />
+                    <volume0 visible="true" val="0x0c" />
                 </VBC_DAC0_DG>
             </Playback>
             <Record>
                 <VBC_ADC0_DG ctl="VBC ADC0 DG Set">
-                    <volume0 visible="true" val="0x18" />
+                    <volume0 visible="true" val="0x06" />
                 </VBC_ADC0_DG>
             </Record>
             <UnprocessRecord>
                 <VBC_ADC0_DG ctl="VBC ADC0 DG Set">
-                    <volume0 visible="true" val="0x18" />
+                    <volume0 visible="true" val="0x06" />
                 </VBC_ADC0_DG>
             </UnprocessRecord>
             <FM>
