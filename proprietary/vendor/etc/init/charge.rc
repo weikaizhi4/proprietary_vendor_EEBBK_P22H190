@@ -42,7 +42,7 @@ service console /system/bin/sh
     seclabel u:r:shell:s0
     setenv HOSTNAME console
 
-service vendor.charge /vendor/bin/charge
+service vendor.charge /system/bin/charger
     class charger
     group input system
     user root
