@@ -1,5 +1,6 @@
 service vendor.mlogservice /vendor/bin/mlogservice
     class main
+    disabled
     user shell
     group system media_rw
     writepid /dev/cpuset/system-background/tasks
